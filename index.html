@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>МияТур — трансферы из России в Грузию</title>
+  <meta name="description" content="МияТур — трансферы Россия → Грузия. Владикавказ, Минеральные Воды, Владикавказ, Минеральные Воды, Краснодар, Батуми, Кутаиси, Степанцминда, Гудаури, Мцхета.">
+  <style>
+    :root{--bg:#0d1512;--bg2:#111c18;--card:#16231f;--card2:#1b2b26;--text:#eef4f1;--muted:#b4c3bc;--line:rgba(255,255,255,.09);--accent:#f2a65a;--accent2:#7dd3a8;--danger:#ff8a80;--shadow:0 20px 50px rgba(0,0,0,.28);--r:22px;--max:1180px}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:radial-gradient(circle at top,rgba(125,211,168,.14),transparent 28%),linear-gradient(180deg,#0a1110 0%,#111917 55%,#0b1110 100%);color:var(--text);line-height:1.5}
+    a{color:inherit} img{max-width:100%} .wrap{width:min(var(--max),calc(100% - 32px));margin:0 auto} .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;border:0;border-radius:999px;padding:.95rem 1.2rem;font-weight:700;text-decoration:none;cursor:pointer;transition:.25s transform,.25s box-shadow,.25s background,.25s opacity;box-shadow:0 10px 24px rgba(0,0,0,.18)} .btn:hover{transform:translateY(-2px)} .btn:focus-visible,.nav a:focus-visible,.icon-btn:focus-visible,.faq-q:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #ffd08a;outline-offset:3px}
+    .btn.primary{background:linear-gradient(135deg,var(--accent),#ffbf7a);color:#22170e} .btn.secondary{background:rgba(255,255,255,.06);color:var(--text);border:1px solid var(--line)} .chip{display:inline-flex;align-items:center;gap:.45rem;padding:.45rem .8rem;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--muted);font-size:.92rem}
+    header{position:sticky;top:0;z-index:50;background:rgba(8,13,12,.72);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)} .head{display:flex;align-items:center;justify-content:space-between;min-height:76px;gap:16px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.logo{width:46px;height:46px;border-radius:14px;background:linear-gradient(145deg,#213930,#0e1916);display:grid;place-items:center;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)} .brand b{font-size:1.05rem;display:block}.brand small{color:var(--muted)}
+    nav{display:flex;gap:20px;align-items:center} .nav a{color:var(--muted);text-decoration:none;font-weight:600} .nav a:hover{color:#fff} .menu-btn{display:none;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--text);border-radius:14px;padding:.75rem .9rem}.mobile-nav{display:none;padding:0 0 16px}.mobile-nav a{display:block;padding:.9rem 0;color:var(--muted);text-decoration:none;border-top:1px solid var(--line)}
+    .hero{padding:44px 0 24px}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:center}.hero h1{font-size:clamp(2.2rem,4vw,4.4rem);line-height:1.02;margin:.3rem 0 1rem}.hero p{color:var(--muted);max-width:60ch;font-size:1.05rem}.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}.stat{padding:14px;border-radius:18px;background:rgba(255,255,255,.05);border:1px solid var(--line)} .stat b{display:block;font-size:1.2rem}.stat span{color:var(--muted);font-size:.92rem} .hero-card{background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.03));border:1px solid var(--line);border-radius:28px;padding:20px;box-shadow:var(--shadow)} .route-badge{display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-radius:18px;background:rgba(255,255,255,.05);border:1px solid var(--line);margin:12px 0} .mount{height:220px;border-radius:24px;background:linear-gradient(180deg,rgba(125,211,168,.12),transparent 40%),linear-gradient(135deg,#20352e 0%,#0d1513 60%);position:relative;overflow:hidden}.mount:before,.mount:after{content:"";position:absolute;inset:auto -10% 0 -10%;height:70%;background:linear-gradient(135deg,transparent 33%,rgba(255,255,255,.14) 34%,transparent 35%),linear-gradient(155deg,transparent 27%,rgba(242,166,90,.2) 28%,transparent 29%);clip-path:polygon(0 100%,10% 58%,24% 74%,38% 36%,54% 67%,68% 42%,84% 63%,100% 30%,100% 100%)} .mount:after{inset:20px 20px auto auto;width:92px;height:92px;border-radius:50%;background:radial-gradient(circle,#ffd28a 0%,rgba(255,210,138,.15) 58%,transparent 60%)}
+    section{padding:26px 0} .section-title{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:18px} .section-title h2{margin:0;font-size:clamp(1.5rem,2.4vw,2.3rem)} .section-title p{margin:0;color:var(--muted);max-width:62ch}
+    .grid{display:grid;gap:16px} .cards{grid-template-columns:repeat(3,1fr)} .card{background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.03));border:1px solid var(--line);border-radius:var(--r);padding:18px;box-shadow:var(--shadow)} .card h3{margin:.4rem 0 .5rem} .card p,.card li{color:var(--muted)} .icon{width:48px;height:48px;border-radius:16px;display:grid;place-items:center;background:rgba(242,166,90,.14);border:1px solid rgba(242,166,90,.22)} .routes{grid-template-columns:repeat(2,1fr)} .route{display:flex;justify-content:space-between;gap:16px;align-items:flex-start}.price{font-weight:800;color:#fff;font-size:1.15rem;white-space:nowrap}.fleet{grid-template-columns:repeat(4,1fr)} .steps{grid-template-columns:repeat(4,1fr)} .step-num{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--accent2),#4fb985);color:#082014;font-weight:900}
+    form{display:grid;gap:12px}.form-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.field{display:grid;gap:7px} label{font-weight:650} input,select,textarea{width:100%;padding:.95rem 1rem;border-radius:16px;border:1px solid var(--line);background:#0e1714;color:var(--text)} textarea{min-height:110px;resize:vertical} .calc{grid-template-columns:1.05fr .95fr;align-items:start}.result{padding:18px;border-radius:22px;background:linear-gradient(180deg,rgba(125,211,168,.11),rgba(255,255,255,.04));border:1px solid var(--line)} .result b{font-size:1.7rem} .note{color:var(--muted);font-size:.95rem}
+    .faq-item{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:rgba(255,255,255,.04)} .faq-q{width:100%;text-align:left;background:transparent;color:var(--text);border:0;padding:16px;font-size:1rem;font-weight:700;display:flex;justify-content:space-between;gap:12px;cursor:pointer}.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 16px;color:var(--muted)} .faq-item[open] .faq-a{padding:0 16px 16px;max-height:220px}
+    footer{padding:30px 0 44px;color:var(--muted)} .contact-grid{grid-template-columns:1.1fr .9fr} .contact-list{display:grid;gap:10px;margin:0;padding:0;list-style:none}.contact-list a{text-decoration:none}.small{font-size:.93rem;color:var(--muted)}
+    .reveal{opacity:0;transform:translateY(18px);animation:reveal .7s ease forwards} .d2{animation-delay:.08s}.d3{animation-delay:.16s}.d4{animation-delay:.24s}.d5{animation-delay:.32s}@keyframes reveal{to{opacity:1;transform:none}}
+    @media (max-width: 980px){.hero-grid,.calc,.contact-grid,.cards,.routes,.fleet,.steps,.form-grid{grid-template-columns:1fr 1fr}.cards,.routes,.fleet,.steps,.contact-grid{gap:14px}.hero-grid,.calc,.contact-grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr}.nav{display:none}.menu-btn{display:inline-flex}.mobile-nav[data-open="true"]{display:block}}
+    @media (max-width: 640px){.wrap{width:min(var(--max),calc(100% - 22px))}.hero{padding-top:24px}.form-grid,.cards,.routes,.fleet,.steps{grid-template-columns:1fr}.section-title{flex-direction:column;align-items:flex-start}.route{flex-direction:column}.price{white-space:normal}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap head">
+      <a class="brand" href="#top" aria-label="МияТур, к началу страницы">
+        <span class="logo" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="28" height="28" role="img" aria-label="Логотип гор и дороги">
+            <path d="M8 33 18 17l7 10 5-7 10 13H8Z" fill="#f2a65a" opacity=".95"/>
+            <path d="M14 16c3 0 5-2 7-4 2 2 4 4 7 4-1 3-4 5-7 5s-6-2-7-5Z" fill="#7dd3a8"/>
+          </svg>
+        </span>
+        <span><b>МияТур</b><small>трансферы Россия → Грузия</small></span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#benefits">Преимущества</a><a href="#routes">Маршруты</a><a href="#fleet">Автопарк</a><a href="#calculator">Калькулятор</a><a href="#contacts">Контакты</a>
+      </nav>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileNav">Меню</button>
+    </div>
+    <div class="wrap mobile-nav" id="mobileNav" data-open="false">
+      <a href="#benefits">Преимущества</a><a href="#routes">Маршруты</a><a href="#fleet">Автопарк</a><a href="#calculator">Калькулятор</a><a href="#contacts">Контакты</a>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero wrap">
+      <div class="hero-grid">
+        <div class="reveal">
+          <span class="chip">Горные маршруты • Верхний Ларс • 24/7</span>
+          <h1>Комфортные трансферы из России в Грузию — без лишних забот</h1>
+          <p>Встречаем, помогаем на границе Верхний Ларс, везём в Тбилиси, Батуми, Кутаиси, Степанцминда, Гудаури и Мцхета. Русскоязычные водители, детские кресла, фиксированная цена.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#calculator">Рассчитать поездку</a>
+            <a class="btn secondary" href="https://wa.me/79682741588" rel="noopener">WhatsApp</a>
+          </div>
+          <div class="stats">
+            <div class="stat"><b>24/7</b><span>Работаем без выходных</span></div>
+            <div class="stat"><b>Фикс</b><span>Цена известна заранее</span></div>
+            <div class="stat"><b>Семьи</b><span>Кресла и багаж</span></div>
+          </div>
+        </div>
+        <aside class="hero-card reveal d2" aria-label="Краткая информация о сервисе">
+          <div class="mount" aria-hidden="true"></div>
+          <div class="route-badge"><span>Россия → Грузия</span><strong>надежный трансфер</strong></div>
+          <div class="route-badge"><span>Границы</span><strong>Верхний Ларс</strong></div>
+          <div class="route-badge"><span>Подача</span><strong>по договоренности</strong></div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="benefits" class="wrap">
+      <div class="section-title"><h2>Почему выбирают «МияТур»</h2><p>Организуем поездку так, чтобы дорога через горы прошла спокойно, безопасно и предсказуемо.</p></div>
+      <div class="grid cards">
+        <article class="card reveal"><div class="icon" aria-hidden="true">⛰️</div><h3>Помощь на границе</h3><p>Подскажем по прохождению Верхнего Ларса и держим связь на всём пути.</p></article>
+        <article class="card reveal d2"><div class="icon" aria-hidden="true">🧸</div><h3>Детские кресла</h3><p>Подберём кресло или бустер по возрасту ребёнка.</p></article>
+        <article class="card reveal d3"><div class="icon" aria-hidden="true">📍</div><h3>Встреча с табличкой</h3><p>Встретим в аэропорту, на вокзале или по адресу с именной табличкой.</p></article>
+        <article class="card reveal d4"><div class="icon" aria-hidden="true">💳</div><h3>Фиксированная цена</h3><p>Без сюрпризов в дороге — ориентир согласовываем заранее.</p></article>
+        <article class="card reveal d5"><div class="icon" aria-hidden="true">🗣️</div><h3>Русскоязычные водители</h3><p>Понимаем запросы, помогаем на маршруте и остаёмся на связи.</p></article>
+        <article class="card reveal d4"><div class="icon" aria-hidden="true">⏱️</div><h3>Работаем 24/7</h3><p>Ранний выезд, ночная подача, срочные заявки — без ограничений.</p></article>
+      </div>
+    </section>
+
+    <section id="routes" class="wrap">
+      <div class="section-title"><h2>Популярные маршруты</h2><p>Цены ниже — ориентировочные. Итог зависит от сезона, количества пассажиров, класса авто и багажа.</p></div>
+      <div class="grid routes">
+        <article class="card route reveal"><div><h3>Владикавказ → Тбилиси</h3><p>Самый востребованный вариант для поездки в столицу Грузии.</p></div><div class="price">от 3 000 ₽</div></article>
+        <article class="card route reveal d2"><div><div><h3>Владикавказ → Степанцминда</h3><p>Короткий маршрут к Казбеги с видом на горы.</p></div></div><div class="price">от 2 500 ₽</div></article>
+        <article class="card route reveal d3"><div><h3>Минеральные Воды → Тбилиси</h3><p>Удобный трансфер из аэропорта и города.</p></div><div class="price">от 5 000 ₽</div></article>
+        <article class="card route reveal d4"><div><h3>Краснодар → Тбилиси</h3><p>Комфортная поездка из курортного региона Кавказских Минеральных Вод.</p></div><div class="price">от 7 000 ₽</div></article>
+        <article class="card route reveal d5"><div><h3>Минеральные Воды → Батуми</h3><p>Дальняя поездка к побережью Грузии с комфортной подачей.</p></div><div class="price">от 7 000 ₽</div></article>
+        <article class="card route reveal"><h3>Направления в Грузии</h3><p>Тбилиси, Батуми, Кутаиси, Степанцминда, Гудаури, Мцхета.</p></article>
+      </div>
+    </section>
+
+    <section id="fleet" class="wrap">
+      <div class="section-title"><h2>Автопарк</h2><p>Подбираем машину под состав пассажиров, багаж и комфорт в пути.</p></div>
+      <div class="grid fleet">
+        <article class="card reveal"><h3>Седан</h3><p>До 3 пассажиров, 2 чемодана, 2 ручные сумки.</p></article>
+        <article class="card reveal d2"><h3>Минивэн</h3><p>До 6 пассажиров, 4–5 чемоданов, удобен для семей и групп.</p></article>
+        <article class="card reveal d3"><h3>Внедорожник</h3><p>До 4 пассажиров, 3 чемодана, уверенно на горных дорогах.</p></article>
+        <article class="card reveal d4"><h3>Микроавтобус</h3><p>До 8–16 пассажиров, багаж по запросу, для больших компаний.</p></article>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <div class="section-title"><h2>Как проходит поездка</h2><p>Простой и понятный процесс: от заявки до прибытия в город назначения.</p></div>
+      <div class="grid steps">
+        <article class="card reveal"><div class="step-num">1</div><h3>Оставляете заявку</h3><p>Пишете дату, маршрут, количество пассажиров и пожелания.</p></article>
+        <article class="card reveal d2"><div class="step-num">2</div><h3>Согласуем цену</h3><p>Подбираем класс авто и сообщаем ориентировочную стоимость.</p></article>
+        <article class="card reveal d3"><div class="step-num">3</div><h3>Встреча и дорога</h3><p>Водитель встречает вас и сопровождает до точки назначения.</p></article>
+        <article class="card reveal d4"><div class="step-num">4</div><h3>Прибытие</h3><p>Довозим до отеля, квартиры, аэропорта или другого адреса.</p></article>
+      </div>
+    </section>
+
+    <section id="calculator" class="wrap">
+      <div class="section-title"><h2>Форма-калькулятор</h2><p>Введите данные, чтобы получить ориентировочную цену и отправить заявку в WhatsApp.</p></div>
+      <div class="grid calc">
+        <form id="calcForm" class="card reveal" novalidate>
+          <div class="form-grid">
+            <div class="field"><label for="name">Имя</label><input id="name" name="name" autocomplete="name" required placeholder="Ваше имя"></div>
+            <div class="field"><label for="phone">Телефон</label><input id="phone" name="phone" autocomplete="tel" required placeholder="+7 (999) 123-45-67"></div>
+            <div class="field"><label for="date">Дата поездки</label><input id="date" name="date" type="date" required></div>
+            <div class="field"><label for="from">Откуда</label><select id="from" name="from" required><option>Владикавказ</option><option>Минеральные Воды</option><option>Краснодар</option></select></div>
+            <div class="field"><label for="to">Куда</label><select id="to" name="to" required><option>Тбилиси</option><option>Батуми</option><option>Кутаиси</option><option>Степанцминда</option><option>Гудаури</option><option>Мцхета</option></select></div>
+            <div class="field"><label for="class">Класс авто</label><select id="class" name="class"><option value="1">Седан</option><option value="1.25">Минивэн</option><option value="1.35">Внедорожник</option><option value="1.6">Микроавтобус</option></select></div>
+            <div class="field"><label for="passengers">Пассажиры</label><select id="passengers" name="passengers"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9+</option></select></div>
+            <div class="field"><label for="luggage">Багаж</label><select id="luggage" name="luggage"><option value="0">Без багажа</option><option value="1">1–2 места</option><option value="2">3–4 места</option><option value="3">5+ мест</option></select></div>
+            <div class="field"><label for="seat">Детское кресло</label><select id="seat" name="seat"><option value="0">Не нужно</option><option value="1">Нужно</option></select></div>
+          </div>
+          <div class="field"><label for="comment">Комментарий</label><textarea id="comment" name="comment" placeholder="Например: встреча в аэропорту, ночной выезд, животное в переноске"></textarea></div>
+          <div class="hero-actions" style="margin:6px 0 0"><button type="submit" class="btn primary">Отправить в WhatsApp</button><button type="button" id="calcBtn" class="btn secondary">Рассчитать цену</button></div>
+          <p class="note" id="errors" aria-live="polite"></p>
+        </form>
+        <aside class="result reveal d2" aria-live="polite">
+          <span class="chip">Ориентировочная стоимость</span>
+          <h3 style="margin:.7rem 0 .3rem">Расчёт по маршруту</h3>
+          <b id="priceOut">—</b>
+          <p class="note" id="priceDesc">Заполните форму и нажмите «Рассчитать цену».</p>
+          <ul class="small">
+            <li>Цена = базовый тариф маршрута × коэффициент класса</li>
+            <li>Доп. параметры могут повлиять на итог</li>
+            <li>Все суммы указаны как ориентировочные</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <div class="section-title"><h2>Отзывы</h2><p>Несколько примеров того, как клиенты описывают поездки с нами.</p></div>
+      <div class="grid cards">
+        <article class="card reveal"><p>«Доехали из Владикавказа в Тбилиси спокойно и без нервов. Водитель помог с багажом и рассказал по границе».</p><strong>Анна, Москва</strong></article>
+        <article class="card reveal d2"><p>«Заказали минивэн до Батуми. Было чисто, удобно и вовремя. Очень понравилась связь 24/7».</p><strong>Сергей, Краснодар</strong></article>
+        <article class="card reveal d3"><p>«Ехали с ребёнком, кресло подготовили заранее. Цена совпала с тем, что обсудили в переписке».</p><strong>Марина, Пятигорск</strong></article>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <div class="section-title"><h2>FAQ</h2><p>Ответы на частые вопросы о трансферах Россия → Грузия.</p></div>
+      <div class="grid" style="gap:10px">
+        <details class="faq-item reveal"><summary class="faq-q">Цена фиксированная? <span>+</span></summary><div class="faq-a"><p>Мы заранее согласовываем ориентировочную стоимость. На итог могут влиять сезон, класс авто, багаж и дополнительные остановки.</p></div></details>
+        <details class="faq-item reveal d2"><summary class="faq-q">Помогаете на Верхнем Ларсе? <span>+</span></summary><div class="faq-a"><p>Да, подсказываем порядок действий, поддерживаем связь и сопровождаем на всём маршруте.</p></div></details>
+        <details class="faq-item reveal d3"><summary class="faq-q">Есть детские кресла? <span>+</span></summary><div class="faq-a"><p>Да, кресло или бустер можно указать в форме заявки.</p></div></details>
+      </div>
+    </section>
+
+    <section id="contacts" class="wrap">
+      <div class="section-title"><h2>Контакты</h2><p>Свяжитесь удобным способом.</p></div>
+      <div class="grid contact-grid">
+        <div class="card reveal">
+          <ul class="contact-list">
+            <li><strong>Телефон:</strong> <a href="tel:+79682741588">+7 (968) 274-15-88</a></li>
+            <li><strong>WhatsApp:</strong> <a href="https://wa.me/79682741588">+7 (968) 274-15-88</a></li>
+            <li><strong>E-mail:</strong> <a href="mailto:afony2677@mail.ru">afony2677@mail.ru</a></li>
+          </ul>
+        </div>
+        <div class="card reveal d2"><h3>МияТур</h3><p>Трансферы из России в Грузию — встреча, комфорт и горный маршрут без лишних хлопот.</p><p class="small">Пункты назначения: Тбилиси, Батуми, Кутаиси, Степанцминда, Гудаури, Мцхета.</p></div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><p>© <span id="y"></span> МияТур. Все права защищены.</p></footer>
+  <script>
+    // !!! ВПИШИТЕ СЮДА СВОЙ НОМЕР WHATSAPP ТОЛЬКО ЦИФРАМИ, БЕЗ ПЛЮСА, ПРОБЕЛОВ И СКБОК !!!
+    const CONFIG = { whatsappNumber: "79682741588" };
+    const routes = {"Владикавказ|Тбилиси":3000,"Владикавказ|Степанцминда":2500,"Минеральные Воды|Тбилиси":5000,"Краснодар|Тбилиси":7000,"Минеральные Воды|Батуми":7000};
+    const fmt = n => new Intl.NumberFormat('ru-RU').format(Math.round(n)) + ' ₽';
+    const $ = s => document.querySelector(s), form = $('#calcForm'), priceOut = $('#priceOut'), priceDesc = $('#priceDesc'), errors = $('#errors');
+    $('#y').textContent = new Date().getFullYear();
+    $('#menuBtn').addEventListener('click',()=>{const n=$('#mobileNav'),o=n.dataset.open!=='true';n.dataset.open=o;$('#menuBtn').setAttribute('aria-expanded',o)});
+    function basePrice(){const from=$('#from').value,to=$('#to').value,key=`${from}|${to}`;return routes[key] ?? null}
+    function calc(){const cls=parseFloat($('#class').value),bags=parseInt($('#luggage').value),seat=parseInt($('#seat').value),p=$('#passengers').value;let price=basePrice()*cls;price += bags*700 + seat*800; if(p==='9+') price*=1.25; priceOut.textContent = fmt(price); priceDesc.textContent = `Маршрут: ${$('#from').value} → ${$('#to').value}. Пассажиры: ${p}, багаж: ${bags}, кресло: ${seat ? 'да' : 'нет'}.` ; return Math.round(price)}
+    $('#calcBtn').addEventListener('click', calc);
+    form.addEventListener('submit',e=>{e.preventDefault(); errors.textContent=''; const name=$('#name').value.trim(), phone=$('#phone').value.trim(), date=$('#date').value; const d=new Date(date+'T00:00:00'); const today=new Date(); today.setHours(0,0,0,0); const msgs=[]; if(name.length<2) msgs.push('Введите имя.'); if(!/^\+?[0-9\s()\-]{10,}$/.test(phone)) msgs.push('Введите корректный телефон.'); if(!date || d < today) msgs.push('Выберите дату не в прошлом.'); if(msgs.length){errors.textContent=msgs.join(' '); return;} const price=calc(); const text=`Здравствуйте! Нужен трансфер МияТур.%0AИмя: ${encodeURIComponent(name)}%0AТелефон: ${encodeURIComponent(phone)}%0AДата: ${$('#date').value}%0AМаршрут: ${$('#from').value} → ${$('#to').value}%0AПассажиры: ${$('#passengers').value}%0AКласс авто: ${$('#class').selectedOptions[0].textContent}%0AБагаж: ${$('#luggage').selectedOptions[0].textContent}%0AДетское кресло: ${$('#seat').selectedOptions[0].textContent}%0AКомментарий: ${encodeURIComponent($('#comment').value || '—')}%0AОриентировочная цена: ${price===null?"уточняется":fmt(price)+" ₽/чел."}`; location.href=`https://wa.me/${CONFIG.whatsappNumber}?text=${text}`; });
+  </script>
+</body>
+</html>
